@@ -1,0 +1,30 @@
+{
+  "name": "remote-pc-mcp",
+  "version": "1.0.0",
+  "description": "Cross-platform (macOS & Windows) Streamable HTTP MCP server for controlling your personal computer remotely via Tailscale from VPS agents (Codex, Claude Code, CloudCLI, etc.).",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test:smoke": "node scripts/smoke-test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "remote-control",
+    "tailscale",
+    "codex",
+    "claude-code",
+    "cloudcli",
+    "macos",
+    "windows"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.0",
+    "zod": "^3.24.0"
+  }
+}

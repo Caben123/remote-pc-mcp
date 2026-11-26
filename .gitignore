@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.local
+.env.*.local
+*.log
+logs/
+scripts/start-hidden.vbs
+.DS_Store
+Thumbs.db
+tmp/
+screenshots/
